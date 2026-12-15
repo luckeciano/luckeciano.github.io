@@ -92,7 +92,7 @@ See [Google Scholar](https://scholar.google.com.br/citations?user=b2aBi8UAAAAJ&h
 <details class="prospective-students">
 <summary>Note for prospective students</summary>
 
-Luckeciano co-supervises a few MSc, PhD and intern students each year at OATML. If you share research interests, please reach out via e-mail. He mostly advises exploratory projects in fundamental research (see past projects in his [CV](/files/cv.pdf)) and expects students to have a high degree of autonomy and epistemic drive.
+Luckeciano co-supervises a few MSc and PhD students each year at OATML (and potentially interns and PhD students at Meta FAIR). If you share research interests, please reach out via e-mail. He mostly advises exploratory projects in fundamental research (see past projects in his [CV](/files/cv.pdf)) and expects students to have a high degree of autonomy and epistemic drive.
 
 </details>
 
