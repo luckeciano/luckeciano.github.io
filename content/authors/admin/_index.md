@@ -23,7 +23,7 @@ organizations:
 bio: My research interests lie in the general area of machine learning, particularly in reinforcement learning and applications in robotics, planning and control, and multi-agent systems.
 
 interests:
-- Reinforcement Learning (Meta-RL, Offline RL, Model-Based RL)
+- Reinforcement Learning
 - Probabilistic Modeling for Decision-Making
 - Applications in LLMs, Robotics, Control Systems
 
@@ -31,7 +31,7 @@ education:
   courses:
   - course: PhD in Computer Science
     institution: University of Oxford
-    year: 2026
+    year: 2027
   - course: MSc in Artificial Intelligence
     institution: Aeronautics Institute of Technology
     year: 2019
@@ -62,6 +62,9 @@ social:
 - icon: medium
   icon_pack: fab
   link: https://medium.com/@luckecianomelo
+- icon: substack
+  icon_pack: custom
+  link: https://substack.com/@luckeciano
 # Link to a PDF of your resume/CV from the About widget.
 # To enable, copy your resume/CV to `static/files/cv.pdf` and uncomment the lines below.
 - icon: cv
@@ -80,7 +83,16 @@ user_groups:
 - Researchers
 - Visitors
 ---
-Luckeciano is a DPhil student in the OATML group, supervised by Yarin Gal and Alessandro Abate. His research interests lie in designing agents that learn behaviors through interactions in an efficient, generalist, safe, and adaptive way. He believes that such agents emerge from three main pillars: semantically rich representations of entities in the world; self-supervised World Models with inductive biases for memory and counterfactual reasoning; and fast policy adaptation mechanisms for out-of-distribution generalization.
+Luckeciano is a final-year PhD candidate in the [OATML](https://oatml.cs.ox.ac.uk/) group at the University of Oxford, supervised by Yarin Gal and Alessandro Abate. He also shares his time with **Meta FAIR**, in the Recursive Self-(Co-)Improvement team, where he works primarily on **RL for LLM Post-Training**. His research investigates the design of autonomous agents that learn continually and efficiently through interaction, combining representation learning, world modeling and intrinsically motivated decision-making. This led him to work on RL for LLMs and, more recently, **Experimental Design for AI scientist agents**.
 
-Previously, he worked as an Applied Scientist at Microsoft, working with multi-modal representation learning and large language models for web data semantic understanding. He also led the RL Research group at the Center of Excellence in AI in Brazil, working with real-world RL applications in scalable digital platforms with industry partners.
+Previously, he was a research intern in the Meta FAIR Coding team, working on Value Functions for LLMs. Before his PhD, he worked as an Applied Scientist at Microsoft, working with multi-modal representation learning and large language models for web data semantic understanding. He also led the RL Research group at the Center of Excellence in AI in Brazil, working with real-world RL applications in scalable digital platforms with industry partners.
+
+See [Google Scholar](https://scholar.google.com.br/citations?user=b2aBi8UAAAAJ&hl=pt-BR) for publications and [CV](/files/cv.pdf) for other professional activities.
+
+<details class="prospective-students">
+<summary>Note for prospective students</summary>
+
+Luckeciano co-supervises a few MSc, PhD and intern students each year at OATML. If you share research interests, please reach out via e-mail. He mostly advises exploratory projects in fundamental research (see past projects in his [CV](/files/cv.pdf)) and expects students to have a high degree of autonomy and epistemic drive.
+
+</details>
 

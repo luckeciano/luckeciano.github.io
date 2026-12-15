@@ -1,0 +1,27 @@
+// Substack icon for the social links (Font Awesome 5 has none).
+// Use in a social entry with `icon_pack: custom` and `icon: substack`.
+// The logo is drawn as a mask over currentColor so it matches the other icons.
+.custom.custom-substack {
+  display: inline-block;
+  width: 0.875em;
+  height: 1em;
+  vertical-align: -0.125em;
+  background-color: currentColor;
+  $substack-svg: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z'/%3E%3C/svg%3E";
+  -webkit-mask: url($substack-svg) no-repeat center / contain;
+  mask: url($substack-svg) no-repeat center / contain;
+}
+
+// Collapsible "Note for prospective students" in the bio.
+details.prospective-students {
+  margin-top: 1rem;
+
+  summary {
+    cursor: pointer;
+    font-weight: 600;
+  }
+
+  p {
+    margin-top: 0.5rem;
+  }
+}
